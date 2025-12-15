@@ -1,0 +1,40 @@
+name: mobile_notepad_app
+description: A simple notepad app using Hive with private notes and PIN lock.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Hive packages
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.15  # Needed for Hive init path
+
+  # Optional: For additional UI (like icons, etc.)
+  cupertino_icons: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Hive code generation
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.6
+  analyzer: ^6.4.1
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/icons/backicon.png
+    - assets/icons/lock.png
+    - assets/icons/favorite.png
+    - assets/icons/logout.png
+    - assets/icons/add.png
+    - assets/icons/delete.png
